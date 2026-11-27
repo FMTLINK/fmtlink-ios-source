@@ -8,8 +8,8 @@ FMTLINK — приложение для защищённого подключе�
 
 ## Где исходник моей сборки
 
-1. **Узнайте номер сборки.** В FMTLINK откройте «Ещё → О приложении → Лицензии открытого ПО → FMTLINK». Кнопка «Исходный код FMTLINK 0.1.0 (12)» показывает версию и номер сборки и сразу ведёт на нужную страницу. Номер виден и в TestFlight, рядом с названием приложения.
-2. **Откройте релиз с этим номером** в разделе [Releases](https://github.com/FMTLINK/fmtlink-ios-source/releases). Метка релиза — `v<версия>-b<сборка>`, например `v0.1.0-b12` для версии 0.1.0, сборки 12.
+1. **Узнайте номер сборки.** В FMTLINK откройте «Ещё → О приложении → Лицензии открытого ПО → FMTLINK». Кнопка «Исходный код FMTLINK 0.1.0 (3)» показывает версию и номер сборки и сразу ведёт на нужную страницу. Номер виден и в TestFlight, рядом с названием приложения.
+2. **Откройте релиз с этим номером** в разделе [Releases](https://github.com/FMTLINK/fmtlink-ios-source/releases). Метка релиза — `v<версия>-b<сборка>`, например `v0.1.0-b3` для версии 0.1.0, сборки 3.
 3. **Скачайте файлы из блока Assets** этого релиза:
    - `fmtlink-ios-<версия>-b<сборка>-source-<коммит>.tar.gz` — исходный код приложения и сетевого расширения, проект и скрипты сборки;
    - `sing-box-v1.13.21-628cb31.tar.gz` — исходный код ядра sing-box той версии, что внутри сборки, без изменений;
@@ -21,7 +21,7 @@ FMTLINK — приложение для защищённого подключе�
 
 ## Как собрать свою версию
 
-Пошаговая инструкция — файл `BUILD.md` в архиве каждой сборки и на метке этой сборки в репозитории, например [BUILD.md для 0.1.0 (12)](https://github.com/FMTLINK/fmtlink-ios-source/blob/v0.1.0-b12/BUILD.md). Понадобится Mac с Xcode и своя учётная запись Apple. Наши ключи подписи для этого не нужны. Какие учётные записи Apple позволяют ставить приложения с Network Extension, решает Apple.
+Пошаговая инструкция — файл `BUILD.md` в архиве каждой сборки и на метке этой сборки в репозитории, например [BUILD.md для 0.1.0 (3)](https://github.com/FMTLINK/fmtlink-ios-source/blob/v0.1.0-b3/BUILD.md). Понадобится Mac с Xcode и своя учётная запись Apple. Наши ключи подписи для этого не нужны. Какие учётные записи Apple позволяют ставить приложения с Network Extension, решает Apple.
 
 ## Ваши права — простыми словами
 
@@ -56,15 +56,15 @@ This repository holds **the complete source code of every build we distribute**.
 
 ## Where is the source of my build
 
-1. **Find your build number.** In FMTLINK open “Ещё → О приложении → Лицензии открытого ПО → FMTLINK” (More → About → Open-source licences → FMTLINK). The button “Исходный код FMTLINK 0.1.0 (12)” shows the version and build and opens the right page. TestFlight also shows the build number next to the app name.
-2. **Open the release with that number** under [Releases](https://github.com/FMTLINK/fmtlink-ios-source/releases). Release tags are `v<version>-b<build>`, for example `v0.1.0-b12`.
+1. **Find your build number.** In FMTLINK open “Ещё → О приложении → Лицензии открытого ПО → FMTLINK” (More → About → Open-source licences → FMTLINK). The button “Исходный код FMTLINK 0.1.0 (3)” shows the version and build and opens the right page. TestFlight also shows the build number next to the app name.
+2. **Open the release with that number** under [Releases](https://github.com/FMTLINK/fmtlink-ios-source/releases). Release tags are `v<version>-b<build>`, for example `v0.1.0-b3`.
 3. **Download the files under Assets:** the app source archive, the unmodified sing-box source of the bundled version, the source of all Go dependencies of the core (to build without third-party servers), the `Libbox.xcframework.zip` core from our build (it can be rebuilt from source byte for byte), and `SHA256SUMS`.
 
 The code is in release archives, not in branches, so every build has its own fixed set of files. The `main` branch contains only this README and the licence text (`COPYING`).
 
 ## Build your own version
 
-Step-by-step guide: `BUILD.md` in every source archive and on the build's tag in this repository, for example [BUILD.md for 0.1.0 (12)](https://github.com/FMTLINK/fmtlink-ios-source/blob/v0.1.0-b12/BUILD.md). You need a Mac with Xcode and your own Apple account. Our signing keys are not needed. Which Apple accounts allow installing apps with a Network Extension is decided by Apple.
+Step-by-step guide: `BUILD.md` in every source archive and on the build's tag in this repository, for example [BUILD.md for 0.1.0 (3)](https://github.com/FMTLINK/fmtlink-ios-source/blob/v0.1.0-b3/BUILD.md). You need a Mac with Xcode and your own Apple account. Our signing keys are not needed. Which Apple accounts allow installing apps with a Network Extension is decided by Apple.
 
 ## Your rights, in plain words
 
